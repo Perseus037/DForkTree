@@ -4,8 +4,12 @@
 
 ### Accelerating Speculative Decoding with<br>Fork-Aware Block Diffusion Draft Trees
 
-**Zhicheng Zheng<sup>*</sup> · Cheng Zhang<sup>*</sup> · Chenkai Tang**  
-<sup>*</sup> Equal contribution
+**Zhicheng Zheng<sup>1,*</sup> · Cheng Zhang<sup>1,*</sup> · Chenkai Tang<sup>2</sup> · Tianxiang Zhao<sup>1,†</sup>**
+
+<sup>1</sup> The Hong Kong University of Science and Technology (Guangzhou)<br>
+<sup>2</sup> Tsinghua University
+
+<sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.
 
 <a href="https://arxiv.org/abs/2611.12356"><img src="assets/badges/arxiv.svg" alt="arXiv paper"></a>
 &nbsp;
@@ -58,7 +62,7 @@ The implementation uses `W=max(B−1, M)` (W=31 by default). The first draft pos
 ```bibtex
 @article{zheng2026dforktree,
   title   = {DForkTree: Accelerating Speculative Decoding with Fork-Aware Block Diffusion Draft Trees},
-  author  = {Zheng, Zhicheng and Zhang, Cheng and Tang, Chenkai},
+  author  = {Zheng, Zhicheng and Zhang, Cheng and Tang, Chenkai and Zhao, Tianxiang},
   journal = {arXiv preprint arXiv:2611.12356},
   year    = {2026},
   url     = {https://arxiv.org/abs/2611.12356}
