@@ -55,7 +55,7 @@ No additional training or extra drafter forward pass is required.
 
 The implementation uses `W=max(B−1, M)` (W=31 by default). The first draft position is unchanged.
 
-**Reference environment:** Linux · Python 3.12 · CUDA 13 · SGLang 0.5.22 · RTX 6000PRO.
+**Reference environment:** Linux · Python 3.12 · CUDA 13 · SGLang 0.5.22 · RTX 5090/RTX 6000PRO.
 
 ## 📖 Citation
 
